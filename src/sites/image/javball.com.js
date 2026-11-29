@@ -19,6 +19,7 @@
  * @domain fc2ppv.stream
  * @domain fc2ppv.vip
  * @domain french18.com
+ * @domain german18.com
  * @domain giantxporn.com
  * @domain girlxxx.vip
  * @domain hentai-manga.org
@@ -74,6 +75,7 @@ _.register({
     "https://fc2ppv.stream/upload/en/*",
     "https://fc2ppv.vip/upload/en/*",
     "https://french18.com/f/en/*",
+    "https://german18.com/g/en/*",
     "https://giantxporn.com/g/en/*",
     "https://girlxxx.vip/upload/en/*",
     "https://hentai-manga.org/upload/en/*",
