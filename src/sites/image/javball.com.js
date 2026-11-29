@@ -1,6 +1,7 @@
 /**
  * @domain 2minx.com
  * @domain 3sporn.com
+ * @domain african18.com
  * @domain ai18.pics
  * @domain aixxx.vip
  * @domain anime-jav.vip
@@ -57,6 +58,7 @@ _.register({
   rule: [
     "https://2minx.com/upload/en/*",
     "https://3sporn.com/s/en/*",
+    "https://african18.com/a/en/*",
     "https://ai18.pics/upload/en/*",
     "https://aixxx.vip/upload/en/*",
     "https://anime-jav.vip/upload/en/*",
