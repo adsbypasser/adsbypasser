@@ -4,7 +4,6 @@
  * @domain img.javstore.net
  * @domain img.trafficimage.club
  * @domain imghit.com
- * @domain imgpulse.top
  * @domain imgxxt.in
  * @domain lookmyimg.com
  * @domain orangepix.is
@@ -22,7 +21,6 @@ _.register({
     host: [
       /^(img\.)?trafficimage\.club$/,
       /^img\.javstore\.net$/,
-      /^imgpulse\.top$/,
       /^imgxxt\.in$/,
       /^lookmyimg\.com$/,
       /^orangepix\.is$/,
