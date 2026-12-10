@@ -48,6 +48,7 @@
  * @domain russian18.vip
  * @domain s-porn.com
  * @domain sht-link.com
+ * @domain spanish18.vip
  * @domain stits.vip
  * @domain thaiav.org
  * @domain tight-pussy.com
@@ -106,6 +107,7 @@ _.register({
     "https://russian18.vip/upload/en/*",
     "https://s-porn.com/upload/en/*",
     "https://sht-link.com/upload/en/*",
+    "https://spanish18.vip/s/en/*",
     "https://stits.vip/s/en/*",
     "https://thaiav.org/upload/en/*",
     "https://tight-pussy.com/t/en/*",
