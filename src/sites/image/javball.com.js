@@ -15,6 +15,7 @@
  * @domain cnxxx.org
  * @domain colombian18.com
  * @domain cosplaytele.vip
+ * @domain cowgirl18.vip
  * @domain cumshotvid.vip
  * @domain cute-porn.com
  * @domain fc2ppv.me
@@ -74,6 +75,7 @@ _.register({
     "https://cnxxx.org/upload/en/*",
     "https://colombian18.com/c/en/*",
     "https://cosplaytele.vip/upload/en/*",
+    "https://cowgirl18.vip/c/en/*",
     "https://cumshotvid.vip/c/en/*",
     "https://cute-porn.com/c/en/*",
     "https://fc2ppv.me/upload/en/*",
