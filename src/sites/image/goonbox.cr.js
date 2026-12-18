@@ -6,7 +6,7 @@ _.register({
     host: /^goonbox\.cr$/,
   },
   async ready() {
-    await _.wait(300);
+    await _.wait(600);
     const a = $(".btn-primary");
     await $.openLink(a.href);
   },
