@@ -43,8 +43,7 @@
       path: /^\/[^/]+$/,
     },
     async ready() {
-      // AdLinkFly's checkAdsbypasserUser() flags document.title ending with "AdsBypasser" (setting ab=1)
-      document.title = document.title.replace(/ - AdsBypasser$/, "");
+      // AdLinkFly's checkAdsbypasserUser() sets ab=1 on flagged users
       if ($.getCookie("ab") === "1") {
         document.cookie = "ab=2; path=/";
       }

@@ -21,13 +21,6 @@ function disableWindowOpen() {
 }
 
 // -----------------------------
-// DOM helpers
-// -----------------------------
-function changeTitle() {
-  document.title += " - AdsBypasser";
-}
-
-// -----------------------------
 // Lifecycle hooks
 // -----------------------------
 async function beforeDOMReady(handler) {
@@ -45,7 +38,6 @@ async function beforeDOMReady(handler) {
 
 async function afterDOMReady(handler) {
   disableLeavePrompt(usw.document.body);
-  changeTitle();
   await handler.ready();
 }
 
