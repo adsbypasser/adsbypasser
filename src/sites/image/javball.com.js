@@ -4,6 +4,7 @@
  * @domain african18.com
  * @domain ai18.pics
  * @domain aixxx.vip
+ * @domain american18.vip
  * @domain anime-jav.vip
  * @domain bbcuck.com
  * @domain brazilian18.com
@@ -64,6 +65,7 @@ _.register({
     "https://african18.com/a/en/*",
     "https://ai18.pics/upload/en/*",
     "https://aixxx.vip/upload/en/*",
+    "https://american18.vip/a/en/*",
     "https://anime-jav.vip/upload/en/*",
     "https://bbcuck.com/upload/en/*",
     "https://brazilian18.com/b/en/*",
