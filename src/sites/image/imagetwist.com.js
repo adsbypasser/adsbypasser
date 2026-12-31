@@ -8,6 +8,7 @@
  * @domain phun.imagetwist.com
  * @domain picshick.com
  * @domain picturelol.com
+ * @domain vipr.im
  */
 
 // These are all domains of imagetwist.com
@@ -23,6 +24,7 @@ _.register({
       /^imagexport\.com$/,
       /^picshick\.com$/,
       /^picturelol\.com$/,
+      /^vipr\.im$/,
     ],
   },
   async ready() {
