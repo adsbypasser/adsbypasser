@@ -1,10 +1,9 @@
 /**
- * @domain katfile.co
  * @domain katfile.com
  */
 _.register({
   rule: {
-    host: [/^katfile\.co$/, /^katfile\.com$/],
+    host: /^katfile\.com$/,
   },
   async ready() {
     await _.wait(1000);
